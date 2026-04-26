@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynamic Background Color Generator</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="card">
+  <div id="hex-display">#FF6B6B</div>
+  <div id="rgb-display">rgb(255, 107, 107)</div>
+  <h1 id="color-name">Coral Blush</h1>
+
+  <!-- MODE SELECTOR -->
+  <div class="mode-row">
+    <button class="mode-btn active" onclick="setMode('random',this)">Random</button>
+    <button class="mode-btn" onclick="setMode('pastel',this)">Pastel</button>
+    <button class="mode-btn" onclick="setMode('vivid',this)">Vivid</button>
+    <button class="mode-btn" onclick="setMode('dark',this)">Dark</button>
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="controls">
+    <button class="btn accent" onclick="generate()">↻ Generate</button>
+    <button class="btn" onclick="copyHex()">Copy Hex</button>
+    <button class="btn" id="auto-btn" onclick="toggleAuto()">Auto: OFF</button>
+  </div>
+
+  <!-- PALETTE HISTORY -->
+  <div id="palette-row"></div>
+
+  <div id="hint">Space = generate &nbsp;|&nbsp; ← → = history &nbsp;|&nbsp; C = copy</div>
+</div>
+
+<div id="toast"></div>
+
+<script src="colour.js"></script>
+</body>
+</html>
+
